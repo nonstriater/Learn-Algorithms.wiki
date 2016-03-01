@@ -1,1 +1,1 @@
-Welcome to the Learn-Algorithms wiki!
+欢迎，这是我学习算法的一些随笔，欢迎加入~
